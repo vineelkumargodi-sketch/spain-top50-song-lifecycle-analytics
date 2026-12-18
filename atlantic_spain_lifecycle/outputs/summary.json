@@ -1,0 +1,89 @@
+{
+  "validation": {
+    "raw_rows": 27800,
+    "clean_rows": 27750,
+    "first_date": "2024-05-18",
+    "last_date": "2025-11-27",
+    "snapshot_days": 555,
+    "calendar_days": 559,
+    "missing_dates": [
+      "2025-03-14",
+      "2025-03-25",
+      "2025-07-11",
+      "2025-08-13"
+    ],
+    "over_full_dates": {
+      "2025-03-01": 100
+    },
+    "rows_dropped_duplicates": 50,
+    "days_not_50_after_clean": 0,
+    "raw_unique_song_strings": 545,
+    "raw_unique_artist_strings": 306,
+    "unique_songs_after_normalisation": 575,
+    "inconsistent_attribute_songs": 20,
+    "null_cells": 0
+  },
+  "kpis": {
+    "songs_total": 575,
+    "songs_entered_in_window": 525,
+    "avg_days_on_playlist_all": 48.26086956521739,
+    "avg_days_on_playlist": 43.70666666666666,
+    "median_days_on_playlist": 11.0,
+    "avg_days_completed": 43.602105263157895,
+    "km_median_days": 13.0,
+    "entry_to_peak_days": 9.6,
+    "entry_to_peak_median": 0.0,
+    "churn_rate": 0.0344,
+    "daily_entries": 1.72,
+    "rank_volatility": 1.8822475421028826,
+    "rsi": 0.34559814201467964,
+    "explicit_lifecycle_ratio": 1.0489063525935653,
+    "explicit_lifecycle_median_ratio": 1.3333333333333333,
+    "explicit_lifecycle_n": [
+      240,
+      285
+    ],
+    "single_vs_album_ratio": 1.5562415372939007,
+    "single_vs_album_median_ratio": 3.5,
+    "single_vs_album_n": [
+      246,
+      279
+    ],
+    "explicit_lifecycle_score": 104.89063525935653
+  },
+  "stats": {
+    "mw_explicit_p": 0.8732663140604592,
+    "mw_single_album_p": 3.859789151527548e-06,
+    "spearman_duration_days": [
+      0.1022536660779786,
+      0.01910443627178822
+    ],
+    "spearman_albumsize_days": [
+      -0.23178986525938097,
+      7.802380944716043e-08
+    ],
+    "spearman_peakpop_days": [
+      0.6539329634496515,
+      2.283920109811112e-65
+    ],
+    "spearman_albumsize_rsi": [
+      0.07725742729980972,
+      0.07695817964400388
+    ],
+    "share_debut_at_peak": 0.52,
+    "share_debut_top10": 0.1580952380952381,
+    "share_songs_le7d": 0.4419047619047619,
+    "share_songs_gt90d": 0.17714285714285713,
+    "share_slotdays_gt90d_songs": 0.7171531531531532,
+    "share_songs_reentered": 0.3356521739130435,
+    "weekday_churn": {
+      "Friday": 0.029090909090909087,
+      "Monday": 0.06725,
+      "Saturday": 0.024675324675324677,
+      "Sunday": 0.0215,
+      "Thursday": 0.022531645569620253,
+      "Tuesday": 0.049367088607594936,
+      "Wednesday": 0.02564102564102564
+    }
+  }
+}
